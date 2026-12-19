@@ -1,5 +1,7 @@
 # AI-Style Mock Interview Simulator
 
+**Live Demo:** https://2007-RPS.github.io/AI--Mock-Interview-Simulator/
+
 ## Overview
 
 The AI-Style Mock Interview Simulator is a browser-based interview preparation tool that allows candidates to practise answering role-specific subjective and technical coding questions within a timed environment. After each answer, the application provides instant feedback—scoring the response across measurable dimensions or executing code against test cases.
