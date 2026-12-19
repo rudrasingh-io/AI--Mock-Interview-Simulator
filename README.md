@@ -1,6 +1,6 @@
 # AI-Style Mock Interview Simulator
 
-**Live Demo:** https://2007-RPS.github.io/AI--Mock-Interview-Simulator/
+**Live Demo:** https://rudrasingh-io.github.io/AI--Mock-Interview-Simulator/
 
 ## Overview
 
